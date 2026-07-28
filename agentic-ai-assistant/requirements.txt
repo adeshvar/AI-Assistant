@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+PyJWT
+anthropic          # real-model path
+faiss-cpu          # optional: pure-python fallback included
+numpy
+langgraph          # optional: fallback orchestrator included
