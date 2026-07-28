@@ -1,0 +1,12 @@
+[
+  {"query": "What is the refund window for electronics?",
+   "expect_route": "retrieval", "expect_source": "refund_policy.md"},
+  {"query": "How many orders are in the database?",
+   "expect_route": "sql", "expect_sql_contains": "count"},
+  {"query": "What are the top categories by revenue?",
+   "expect_route": "sql", "expect_sql_contains": "group by"},
+  {"query": "How long do JWT tokens last?",
+   "expect_route": "retrieval", "expect_source": "security_standards.md"},
+  {"query": "Where do reject files land?",
+   "expect_route": "retrieval", "expect_source": "oncall_runbook.md"}
+]
